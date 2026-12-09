@@ -1,14 +1,15 @@
 [build-system]
-requires = ["setuptools>=64", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "k8s-health-monitor"
-version = "1.1.0"
+version = "1.2.0"
 description = "Kubernetes cluster health report for the terminal and the browser: node/pod/deployment status, resource accounting and security findings"
 readme = "README.md"
-requires-python = ">=3.9"
-license = { file = "LICENSE" }
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Ankita Salaria" }]
 keywords = ["kubernetes", "health-check", "observability", "kubectl", "cli", "security"]
 classifiers = [
@@ -24,6 +25,9 @@ dependencies = [
     "rich>=13.0.0",
     "requests>=2.31.0",
 ]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "flake8>=7.0", "build>=1.2"]
 
 [project.urls]
 Homepage = "https://github.com/Ankitavasudev/k8s-health-monitor"

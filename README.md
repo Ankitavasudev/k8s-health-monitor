@@ -53,11 +53,18 @@ node and a degraded deployment so every branch of the UI is visible.
 ## Install
 
 ```bash
-pip install git+https://github.com/Ankitavasudev/k8s-health-monitor@v1.1.0
+# wheel and sdist are attached to every tagged release
+pip install https://github.com/Ankitavasudev/k8s-health-monitor/releases/download/v1.2.0/k8s_health_monitor-1.2.0-py3-none-any.whl
 k8s-health-monitor --demo
 ```
 
-Python 3.9+. Running against a real cluster also needs `kubectl` on `PATH` and a
+Or install straight from the tag:
+
+```bash
+pip install git+https://github.com/Ankitavasudev/k8s-health-monitor@v1.2.0
+```
+
+Python 3.10+. Running against a real cluster also needs `kubectl` on `PATH` and a
 kubeconfig; `--demo` needs neither. From a clone: `pip install -r requirements.txt`
 and `python k8s_monitor.py`.
 

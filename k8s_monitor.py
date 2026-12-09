@@ -39,7 +39,7 @@ except ImportError:
 console = Console()
 err_console = Console(stderr=True)
 
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 
 
 # â”€â”€â”€ Kubectl Wrapper â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
@@ -803,7 +803,10 @@ def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-    parser = argparse.ArgumentParser(description="Kubernetes Cluster Health Monitor")
+    parser = argparse.ArgumentParser(
+        prog="k8s-health-monitor",
+        description="Kubernetes Cluster Health Monitor",
+    )
     parser.add_argument("--kubeconfig", help="Path to kubeconfig file")
     parser.add_argument("--context", help="Kubernetes context to use")
     parser.add_argument("--namespace", "-n", help="Specific namespace to scan")
