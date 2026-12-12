@@ -14,6 +14,8 @@ python k8s_monitor.py             # your current kubeconfig context
 **Live report:** <https://ankitavasudev.github.io/k8s-health-monitor/> — the HTML
 output of `--demo`, published straight from this repo.
 
+![k8s-health-monitor report](docs/demo.png)
+
 ## What it reports
 
 | Section | What you get |
